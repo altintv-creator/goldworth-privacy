@@ -8,3 +8,4 @@ GoldWorth için kayıtlı olduğundan kök `index.html` taşınmamalı, repo ad�
 |---|---|
 | GoldWorth | https://altintv-creator.github.io/goldworth-privacy/ |
 | PawAdventure | https://altintv-creator.github.io/goldworth-privacy/pawadventure/ |
+| Lootix | https://altintv-creator.github.io/goldworth-privacy/lootix/ |
